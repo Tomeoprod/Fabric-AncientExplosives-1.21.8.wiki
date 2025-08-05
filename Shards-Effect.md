@@ -1,0 +1,1 @@
+Shards is an effect that is applied by echo explosions to mobs and players who are close. When Shards is active, any movement expect sneaking, will cause 0.5 damage but the damages scale with the level of Shards you get. Example Shards 4 = 2 damage = 1 hearts of damage . The damage caused by Shards is called internal bleeding and as such ignores armor protection.
