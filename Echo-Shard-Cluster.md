@@ -3,4 +3,4 @@ The Echo Shard Cluster is a throwable item made of 3 Echo Shards stuck together 
 When shattered, every mob and player in an 8 block radius will be given the Shards effect. Players with armor will not get it automatically but will instead have a percentage chance to get the effect 25% for 1 piece of armor, 12.5% for 2, 8.3% for 3 and 6.25% for 4 pieces.
 
 <img width="256" height="256" alt="Echo Shard Cluster" src="https://github.com/user-attachments/assets/2c69fa96-13cb-42ef-abda-e4a8fc29d633" />
-<img width="465" height="219" alt="Echo Shard Cluster Recipe" src="https://github.com/user-attachments/assets/a89a20f6-b583-41cb-ad2d-1afbf5f9838d" />
+<img width="464" height="217" alt="Echo Shard Cluster Recipe" src="https://github.com/user-attachments/assets/decc7915-d8a2-4435-b418-c8cdd1e90d92" />
